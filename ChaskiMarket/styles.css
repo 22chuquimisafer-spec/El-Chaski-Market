@@ -108,9 +108,9 @@ button { cursor: pointer; }
 .cat-dot { width: 74px; height: 74px; border-radius: 50%; background-size: cover; background-position: center; border: 3px solid var(--white); box-shadow: 0 0 0 2px var(--line); display: grid; place-items: center; color: var(--white); font-weight: 800; transition: box-shadow 0.2s, transform 0.2s; }
 .dot-todos { background-color: var(--ink); font-size: 0.85rem; }
 .dot-ofertas { background-color: var(--accent); font-size: 1.4rem; }
-.dot-tecnologia { background-color: var(--primary); background-image: url("https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=200"); }
-.dot-ropa { background-color: #334155; background-image: url("https://i.redd.it/2qxldihhjm261.jpg"); }
-.dot-cremas { background-color: #be185d; background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEgKg7dFDY-vOtvXZ83MPWSbe1BIj9wwHGXudNnJocsVKPm4TMc3NUb_g&s=10"); }
+.dot-tecnologia { background-color: var(--primary); background-image: url("https://i.redd.it/2qxldihhjm261.jpg"); }
+.dot-ropa { background-color: #334155; background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKhfBUTO3ZCQpTJTmpFgG0Xr9TqbJM4LRCAs_iyLcoZg&s=10"); }
+.dot-cremas { background-color: #be185d; background-image: url("WhatsApp Image 2026-11-29 at 18.57.09 (2).jpeg"); }
 .dot-navidad { background-color: var(--teal); background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzHQzqhaMEE0suxU2ri4hpNAdG6OUkmbtqTGJVxMy6qw&s=10"); }
 .cat-label { font-size: 0.85rem; font-weight: 700; color: var(--muted); }
 .cat-tab:hover .cat-dot { transform: scale(1.05); }
